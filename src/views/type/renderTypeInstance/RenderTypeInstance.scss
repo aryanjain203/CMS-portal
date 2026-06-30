@@ -1,0 +1,157 @@
+@import '../../../assets/scss/themes-vars.module';
+
+.bredcrum {
+    display: flex;
+    font-size: 14px;
+    line-height: 20px;
+    padding-bottom: 12px;
+    text-transform: capitalize;
+    cursor: pointer;
+
+    span {
+        display: inline-block;
+        margin: 0 4px;
+    }
+
+    a {
+        color: $blue;
+
+        &:last-child {
+            color: #000;
+            pointer-events: none;
+        }
+        &:hover {
+            color: $blue !important;
+        }
+    }
+}
+
+.full-width {
+    width: 100%;
+}
+
+.no-margin {
+    margin: 0;
+}
+
+.mb-16 {
+    margin-bottom: 16px;
+}
+
+.sub_button {
+    position: relative;
+
+    img {
+        width: 24px;
+        filter: invert(1);
+    }
+}
+
+.toggle_btn {
+    position: relative;
+    display: inline-block;
+    z-index: 1;
+
+    .MuiToggleButtonGroup-root {
+        display: flex;
+        width: 100%;
+        white-space: nowrap;
+        border-radius: 0px;
+
+        .MuiToggleButton-root {
+            width: 100%;
+            min-width: 80px;
+            border: none;
+            color: #000;
+            border-radius: 0px;
+            font-size: 14px;
+            line-height: 1;
+            font-weight: 400;
+            background: none;
+
+            &:focus {
+                outline: none;
+                background: none;
+            }
+
+            &.Mui-selected {
+                background: none;
+                color: $blue;
+                border: none;
+                border-bottom: 2px solid $blue;
+                font-weight: 600;
+                padding: 0px;
+                box-shadow: none;
+                outline: none;
+                padding: 6px 10px;
+            }
+
+            &:first-child {
+                padding-left: 0px;
+            }
+        }
+    }
+}
+
+.css-1mdrokj-MuiButtonBase-root-MuiToggleButton-root:hover {
+    background: none !important;
+}
+
+.info_text {
+    position: absolute;
+    left: -150px;
+    top: 15px;
+    font-size: 12px;
+    font-weight: 500;
+    font-style: italic;
+    color: $errorDark;
+
+    span {
+        position: absolute;
+        top: -5px;
+        left: -5px;
+    }
+}
+
+.d-flex {
+    position: absolute;
+    top: -40px;
+    right: 0;
+
+    .btn-info {
+        margin: 0px 8px;
+    }
+}
+
+.form_container {
+    .MuiDivider-fullWidth {
+        display: none;
+    }
+
+    .css-ofrcno-MuiGrid-root {
+        align-items: flex-start;
+    }
+}
+
+.publish-changes-hint {
+    display: block;
+    margin-top: 4px;
+    padding-left: 16px;
+    font-size: 11px;
+    font-style: italic;
+    color: #888;
+    white-space: nowrap;
+}
+
+// button2 color is white so its not look good when its disabled
+.button2,
+.button1 {
+    &:disabled {
+        opacity: 0.1;
+        cursor: not-allowed;
+        color: $grey500;
+        background-color: $paper;
+        border: 1px solid $grey500;
+        cursor: not-allowed;
+    }
+}

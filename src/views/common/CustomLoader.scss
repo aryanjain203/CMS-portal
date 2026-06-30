@@ -1,0 +1,117 @@
+@import '../../assets/scss/themes-vars.module';
+
+.loading {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: $paper;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .roundLogo {
+        margin-left: 0px;
+        animation: loader 1.25s infinite;
+    }
+
+    img {
+        filter: grayscale(100%);
+        margin-left: 20px;
+    }
+
+    p {
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 0px;
+        margin-top: 20px;
+        font-weight: 600;
+        color: gray;
+    }
+    .logo-animation{
+        text-align: center;
+    }
+}
+
+@keyframes loader {
+    0% {
+        rotate: 0deg;
+    }
+
+    100% {
+        rotate: 180deg;
+    }
+}
+
+.stage {
+    display: flex;
+    position: relative;
+    margin-bottom: 10px;
+    justify-content: center;
+}
+
+.dotCollision {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
+    background-color: gray;
+    color: gray;
+    display: inline-block;
+
+    &::before,
+    &::after {
+        content: "";
+        display: inline-block;
+        position: absolute;
+        top: 0;
+    }
+
+    &::before {
+        left: -10px;
+        width: 10px;
+        height: 10px;
+        border-radius: 5px;
+        background-color: gray;
+        color: gray;
+        animation: dot-collision-before 2s infinite ease-in;
+    }
+
+    &::after {
+        left: 10px;
+        width: 10px;
+        height: 10px;
+        border-radius: 5px;
+        background-color: gray;
+        color: gray;
+        animation: dot-collision-after 2s infinite ease-in;
+        animation-delay: 1s;
+    }
+}
+
+@keyframes dot-collision-before {
+
+    0%,
+    50%,
+    75%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-15px);
+    }
+}
+
+@keyframes dot-collision-after {
+
+    0%,
+    50%,
+    75%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(15px);
+    }
+}

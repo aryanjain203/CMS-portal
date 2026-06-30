@@ -1,0 +1,48 @@
+.download_container {
+    &.card {
+        margin-top: 120px;
+    }
+}
+.upload_container {
+    /* background-color: darkgreen; */
+
+    .heading {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+    input[type='file'] {
+        display: none;
+    }
+}
+
+.heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.card {
+    padding: 16px;
+    margin-top: 2rem;
+    width: 50%;
+    margin: auto;
+    margin-top: 2rem;
+    border-radius: 8px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid; */
+    box-shadow: 1px 2px 9px 8px rgba(0, 0, 0, 0.1);
+}
+.custom-button {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #ccc;
+    padding: 6px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.file_heading {
+    color: red;
+}
+.is_file_selected {
+    color: #0b13eb;
+}

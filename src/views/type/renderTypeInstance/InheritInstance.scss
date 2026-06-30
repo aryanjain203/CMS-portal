@@ -1,0 +1,57 @@
+@import '../../../assets/scss/themes-vars.module';
+.bredcrum {
+    display: flex;
+    font-size: 14px;
+    line-height: 20px;
+    padding-bottom: 36px;
+    text-transform: capitalize;
+    cursor: pointer;
+
+    span {
+        display: inline-block;
+        margin: 0 4px;
+        color: #000;
+    }
+    a {
+        color: $blue;
+
+        &:last-child {
+            color: #000;
+            pointer-events: none;
+        }
+    }
+}
+.info_text {
+    position: absolute;
+    left: -150px;
+    top: 15px;
+    font-size: 12px;
+    font-weight: 500;
+    font-style: italic;
+    color: $errorDark;
+    span {
+        position: absolute;
+        top: -5px;
+        left: -5px;
+    }
+}
+.d-flex {
+    position: absolute;
+    top: -50px;
+    right: 0;
+}
+.toggle_btn {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    .MuiToggleButtonGroup-root {
+        display: flex;
+        .MuiToggleButton-root {
+            width: 100%;
+            &.Mui-selected {
+                background: $darkPrimaryDark !important;
+                color: #fff;
+            }
+        }
+    }
+}

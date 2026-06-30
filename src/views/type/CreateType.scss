@@ -1,0 +1,70 @@
+@import '../../assets/scss/themes-vars.module';
+.mb_20 {
+    margin-bottom: 20px;
+    margin-left: 48px;
+    &:first-child {
+        margin-left: 0;
+    }
+    .checkbox {
+        input {
+            cursor: pointer;
+        }
+    }
+}
+.heading_text {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 20px;
+    color: $darkPaper;
+    font-weight: 600;
+}
+textarea {
+    margin-bottom: 16px;
+    min-height: 56px;
+    background: $paper;
+    border: 1px solid #ececec;
+    color: $black;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 4px;
+    padding: 16px;
+    &:focus,&:focus-visible {
+        border: 1px solid $blue;
+        outline: none;
+    }
+}
+
+.d_flex{
+    display: flex;
+}
+
+.schema_view_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.advanced_settings_title {
+    font-size: 14px;
+    font-weight: 600;
+    color: $darkPaper;
+}
+
+.schema_view_toggle {
+    .MuiToggleButton-root {
+        padding: 2px 14px;
+        text-transform: none;
+        font-size: 13px;
+        line-height: 20px;
+
+        &.Mui-selected {
+            background-color: $blue;
+            color: #fff;
+
+            &:hover {
+                background-color: $blue;
+            }
+        }
+    }
+}

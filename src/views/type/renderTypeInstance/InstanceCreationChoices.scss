@@ -1,0 +1,32 @@
+@import '../../../assets/scss/themes-vars.module';
+
+.creationChoice {
+    &__choice-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        border: 1px solid #0000001f;
+        margin: 1rem;
+        border-radius: 4px;
+    }
+
+    &__pageTitle {
+        text-align: left;
+        margin-bottom: 1rem;
+    }
+}
+
+.backToPage__container {
+    display: flex;
+    h4 {
+        margin-left: 10px;
+    }
+}
+
+.backToPage {
+    position: relative;
+    margin-bottom: 20px;
+    color: $black;
+    display: inline-block;
+}

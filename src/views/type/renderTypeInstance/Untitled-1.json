@@ -1,0 +1,30 @@
+{
+    "j_parentId": "69cd2de3aaa9374a602af464",
+    "j_meta": {
+        "inheritsInstance": true,
+        "description": "card5",
+        "displayName": "card5",
+        "isActive": true,
+        "active_start_time": "",
+        "active_end_time": ""
+    },
+    "j_json": {
+        "j_ref": {
+            "client": "playground",
+            "type": "cricket_card",
+            "id": "69ccd5f8da6ff8b84d83bf9b",
+            "overrides": {
+                "j_json": {
+                    "template": "image",
+                    "data": {
+                        "headline": "Parvez Hossain Emon Out of PSL 2026 with Shoulder Injury",
+                        "body": "Parvez Hossain Emon has been ruled out of PSL 2026 due to a shoulder ligament injury sustained while fielding against Multan Sultans. The Lahore Qalandars confirmed he will return home for recovery after their match against Peshawar Zalmi. Emon scored 71 runs in three games this season, leaving fans eager for his replacement."
+                    }
+                }
+            }
+        }
+    },
+    "j_version": 2847,
+    "j_updatedAt": "2026-04-11T12:20:24.877Z",
+    "id": "69da3db4060fc74eb8baa2fc"
+}

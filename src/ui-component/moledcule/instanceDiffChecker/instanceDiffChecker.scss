@@ -1,0 +1,45 @@
+.diff_container {
+    width: 90%;
+    height: 90%;
+    background-color: #f0f0fa;
+    padding: 32px;
+    position: relative;
+    border-radius: 8px;
+    #diff_viewer{
+        overflow: auto;
+        height: 85%;
+    }
+    .title{
+        color: black;
+        text-align: center;
+    }
+    .close_diff_dialog {
+        position: absolute;
+        right: 16px;
+        z-index: 9999;
+        color: black;
+        top: 16px;
+        cursor: pointer;
+        font-weight: 600;
+    }
+    .dropown_group_container {
+        display: flex;
+        justify-content: space-between;
+        .diff_dropdown_bar {
+            width: 50%;
+            .dropdown_group {
+                display: flex;
+                label {
+                    color: #e82e2e;
+                }
+                .MuiInputBase-root {
+                    margin-top: 0px;
+                }
+                .env_dropdown {
+                }
+                .instance_dropdown {
+                }
+            }
+        }
+    }
+}

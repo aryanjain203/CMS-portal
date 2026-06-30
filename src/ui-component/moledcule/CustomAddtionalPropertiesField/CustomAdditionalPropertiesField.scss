@@ -1,0 +1,207 @@
+.custom-additional-properties {
+    margin-bottom: 20px;
+
+    // Property Definition Section
+    .property-definition-section {
+        margin-bottom: 20px;
+        padding: 15px;
+        background-color: #f5f5f5;
+        border-radius: 8px;
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            margin: 0;
+            color: #333;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .section-toggle-button {
+            padding: 6px 12px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.2s ease;
+            min-width: 36px;
+
+            &:hover {
+                background-color: #1976D2;
+            }
+
+            &:active {
+                transform: scale(0.98);
+            }
+        }
+
+        .property-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+
+            .property-input-group {
+                flex: 1;
+
+                .input-label {
+                    display: block;
+                    font-size: 12px;
+                    margin-bottom: 4px;
+                    color: #666;
+                    font-weight: 500;
+                }
+
+                .property-key-input,
+                .property-type-select {
+                    width: 100%;
+                    padding: 8px;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                    font-size: 14px;
+                    transition: border-color 0.2s ease;
+
+                    &:focus {
+                        outline: none;
+                        border-color: #4CAF50;
+                        box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.1);
+                    }
+
+                    &::placeholder {
+                        color: #999;
+                    }
+                }
+            }
+
+            .remove-button {
+                padding: 8px 12px;
+                background-color: #ff6b6b;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 14px;
+                margin-top: 20px;
+                transition: background-color 0.2s ease;
+
+                &:hover {
+                    background-color: #ff5252;
+                }
+
+                &:active {
+                    transform: scale(0.98);
+                }
+            }
+
+            .expand-button {
+                padding: 8px 12px;
+                background-color: #2196F3;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 14px;
+                margin-top: 20px;
+                transition: background-color 0.2s ease;
+                min-width: 40px;
+
+                &:hover {
+                    background-color: #1976D2;
+                }
+
+                &:active {
+                    transform: scale(0.98);
+                }
+            }
+        }
+
+        .nested-properties {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            padding-left: 10px;
+            border-left: 2px solid #ddd;
+        }
+
+        .add-nested-property-button {
+            padding: 8px 14px;
+            background-color: #66BB6A;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            transition: background-color 0.2s ease;
+
+            &:hover {
+                background-color: #4CAF50;
+            }
+
+            &:active {
+                transform: scale(0.98);
+            }
+        }
+
+        .add-property-button {
+            padding: 10px 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 10px;
+            transition: background-color 0.2s ease;
+
+            &:hover {
+                background-color: #45a049;
+            }
+
+            &:active {
+                transform: scale(0.98);
+            }
+        }
+    }
+
+    // Form Values Section
+    .property-values-section {
+        padding: 15px;
+        background-color: #fff;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+
+        .section-title {
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: #333;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        // Hide the default submit button from Form
+        button[type="submit"] {
+            display: none;
+        }
+    }
+}
+

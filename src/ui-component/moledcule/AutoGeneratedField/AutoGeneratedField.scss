@@ -1,0 +1,30 @@
+.auto-generated-field {
+    .MuiOutlinedInput-root {
+        cursor: not-allowed;
+        background-color: rgba(0, 0, 0, 0.06);
+        pointer-events: auto;
+
+        &:hover .MuiOutlinedInput-notchedOutline {
+            border-color: rgba(0, 0, 0, 0.26);
+        }
+
+        &.Mui-focused .MuiOutlinedInput-notchedOutline {
+            border-color: rgba(0, 0, 0, 0.26);
+            border-width: 1px;
+        }
+
+        .MuiOutlinedInput-notchedOutline {
+            border-color: rgba(0, 0, 0, 0.26);
+        }
+
+        input {
+            cursor: not-allowed;
+            color: rgba(0, 0, 0, 0.38);
+            -webkit-text-fill-color: rgba(0, 0, 0, 0.38);
+        }
+    }
+
+    .MuiInputLabel-root {
+        color: rgba(0, 0, 0, 0.38);
+    }
+}

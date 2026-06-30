@@ -1,0 +1,236 @@
+@import '../../assets/scss/themes-vars.module';
+.info_row {
+    display: flex;
+    margin-bottom: 16px;
+    h2 {
+        text-transform: capitalize;
+        font-weight: bold;
+        font-size: 26px;
+        line-height: 32px;
+    }
+    .btn-info {
+        margin: 0 10px;
+        text-transform: uppercase;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 600;
+        padding: 8px 16px;
+        box-sizing: border-box;
+        background: $darkPrimaryDark;
+        border-color: $darkPrimaryDark;
+        a {
+            color: #fff;
+            &:hover {
+                text-decoration: none;
+            }
+        }
+
+        &:active,
+        &:hover,
+        &:focus {
+            background: $darkPrimaryDark !important;
+            border-color: $darkPrimaryDark !important;
+            box-shadow: none !important;
+        }
+        &:last-child {
+            margin-right: 0;
+        }
+    }
+    .text_right {
+        text-align: right;
+    }
+}
+
+.ml-16 {
+    margin-left: 16px;
+}
+
+// Enhanced footer styles for better layout
+.footerBottom {
+    .button_container {
+        display: flex !important;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+
+        .btn {
+            margin-right: 0 !important; // Remove default margin
+            margin-left: 0 !important;
+            white-space: nowrap;
+
+            &.ml-16 {
+                margin-left: 0 !important; // Override the default ml-16 class
+            }
+        }
+    }
+
+    // Improve bulk actions styling
+    .MuiBox-root {
+        &:has(.MuiTypography-subtitle2) {
+            // Target bulk actions container
+            margin-top: 16px !important;
+            padding: 16px !important;
+            border-radius: 8px !important;
+
+            .MuiBox-root:last-child {
+                // Target button container within bulk actions
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                align-items: center;
+
+                .MuiButton-root {
+                    margin: 0 !important;
+                    flex-shrink: 0;
+                }
+            }
+        }
+    }
+
+    // Ensure footer content stays in bounds
+    > div:last-child {
+        display: flex;
+        align-items: center;
+        padding-right: 30px;
+    }
+}
+
+// Responsive adjustments for smaller screens
+@media (max-width: 1200px) {
+    .footerBottom {
+        .button_container {
+            gap: 12px;
+
+            .btn {
+                font-size: 12px;
+                padding: 10px 14px;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .footerBottom {
+        height: auto !important;
+        min-height: 80px;
+
+        .button_container {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .MuiBox-root {
+            &:has(.MuiTypography-subtitle2) {
+                .MuiBox-root:last-child {
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 6px;
+                }
+            }
+        }
+    }
+}
+
+// Moved from RenderType.css
+.filter-notification-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.filter-notification-expanded {
+    background-color: #fff;
+    border: 1px solid #ff9800;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 300px;
+}
+
+.filter-notification-header {
+    display: flex;
+    align-items: center;
+    background-color: #fff3e0;
+    padding: 8px 12px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.filter-notice-icon {
+    color: #ff9800;
+    margin-right: 8px;
+}
+
+.filter-notification-spacer {
+    margin-left: auto;
+}
+
+.filter-notification-content {
+    padding: 12px;
+    font-size: 14px;
+}
+
+.filter-notification-message {
+    margin: 0;
+}
+
+.filter-notification-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 8px 12px;
+    border-top: 1px solid #eee;
+}
+
+.filter-notification-toggle-btn {
+    background-color: #fff3e0;
+    color: #ff9800;
+    border: 1px solid #ff9800;
+}
+
+.filter-dismiss-btn {
+    color: #1976d2 !important;
+}
+
+/* Floating action buttons extracted from inline sx */
+.fab {
+    position: fixed;
+    right: 20px;
+    z-index: 1300;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--mui-secondary-main, #9c27b0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 1px -2px, rgba(0, 0, 0, 0.14) 0px 2px 2px 0px, rgba(0, 0, 0, 0.12) 0px 1px 5px 0px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.fab:hover {
+    transform: scale(1.1);
+}
+
+.fab-disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.fab-publish {
+    top: calc(7% + 140px);
+}
+
+.fab-delete {
+    top: calc(7% + 210px);
+}
+
+.fab-activate {
+    top: calc(7% + 280px);
+}
+
+.fab-icon {
+    color: #fff;
+    font-size: 24px;
+}
